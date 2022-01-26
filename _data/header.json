@@ -4,12 +4,12 @@
   	"de" : "Maximilian Söchting" },
 
   "lead" : {
-	"en" : "Graduate of the <a href='https://hpi.de/'>Hasso Plattner Institute</a> in Potsdam.",
-	"de" : "Masterabsolvent des <a href='https://hpi.de/'>Hasso-Plattner-Institut</a> in Potsdam." },
+	"en" : "PhD Student at the <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/en'>Image and Signal Processing Group</a> at Leipzig University.",
+	"de" : "Doktorand in der <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/de'>Abteilung für Bild- und Signalverarbeitung</a> an der Universität Leipzig." },
 
   "about" : {
-    "en" : "Interested in computer graphics, human-computer interaction, video game development and music composition.",
-    "de" : "Interessiert an Computergrafik, Human-Computer-Interaction, Videospielentwicklung und Musikkomposition." },
+    "en" : "Developing visualization tools for large-scale, multi-variate climate data sets.",
+    "de" : "Ich entwickle Visualisierungs-Werkzeuge für große, multivariate Klimadatensätze." },
 
-  "picture" : "maximilian-soechting-juni-2017.jpg"
+  "picture" : "maximilian-soechting.jpg"
 }

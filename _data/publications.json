@@ -114,6 +114,24 @@
           "desc": "ResearchGate"
         }
       ]
+    },
+    {
+      "key": "2022-eye-tracking",
+      "bibtex": "2022-eye-tracking.bib",
+      "title": "Tracking Eye Movement for Controlling Real-Time Image-Abstraction Techniques",
+      "date": "2022-01-04",
+      "authors": ["Maximilian Söchting", "Matthias Trapp"],
+      "published": "Computer Vision, Imaging and Computer Graphics Theory and Applications 2022 (Springer)",
+      "thumbnail": "2022-eye-tracking.jpg",
+      "downloads": [{
+          "href": "https://doi.org/10.1007/978-3-030-94893-1_5",
+          "desc": "DOI"
+        },
+        {
+          "href": "https://www.researchgate.net/publication/358060462_Tracking_Eye_Movement_for_Controlling_Real-Time_Image-Abstraction_Techniques",
+          "desc": "ResearchGate"
+        }
+      ]
     }
   ]
 }
