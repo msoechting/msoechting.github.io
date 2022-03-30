@@ -8,11 +8,6 @@
     <span class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left">{{ contact.email_label.[page.lang] }}:</span>
     <div class="col-sm-7">
       <p class="form-control-static"><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
-      <p class="form-control-static text-muted">
-      {{ contact.alternative_label.[page.lang] }}:
-      {% for email in contact.alternative_emails %}{{ email }}{% if email != contact.alternative_emails.last %}, {% endif %}
-      {% endfor %}
-      </p>
     </div>
   </div>
   {% if contact.vcard %}
