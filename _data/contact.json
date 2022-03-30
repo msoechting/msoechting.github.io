@@ -9,8 +9,7 @@
     "en" : "E-Mail",
     "de" : "E-Mail" },
 
-  "alternative_emails" : [
-  	"maximilian.soechting@student.hpi.de" ],
+  "alternative_emails" : [ ],
 
   "alternative_label" : {
     "en" : "Other",
@@ -24,7 +23,7 @@
     "en" : "More",
     "de" : "Weitere" },
 
-  "formspree" : "mail@msoechting.de",
+  "formspree" : "https://formspree.io/f/xayvdbbq",
 
   "form_legend" : {
     "en" : "Drop Me a Line",

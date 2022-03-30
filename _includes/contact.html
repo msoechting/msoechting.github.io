@@ -3,7 +3,7 @@
   <h1>{{ contact.heading.[page.lang] | escape }}</h1>
 </div>
 
-<form id="contact-form" action="//formspree.io/{{ contact.email }}" method="POST">
+<form id="contact-form" action="{{ contact.formspree }}" method="POST">
   <div class="form-group row">
     <span class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left">{{ contact.email_label.[page.lang] }}:</span>
     <div class="col-sm-7">
