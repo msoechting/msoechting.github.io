@@ -4,12 +4,12 @@
   	"de" : "Maximilian Söchting" },
 
   "lead" : {
-	"en" : "PhD Student at the <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/en'>Image and Signal Processing Group</a> at Leipzig University.",
-	"de" : "Doktorand in der <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/de'>Abteilung für Bild- und Signalverarbeitung</a> an der Universität Leipzig." },
+	"en" : "PhD candidate at the <a href='https://www.rsc4earth.de/'>Remote Sensing Centre for Earth System Research</a> and the <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/en'>Image and Signal Processing Group</a> at Leipzig University.",
+	"de" : "Doktorand am <a href='https://www.rsc4earth.de/'>Remote Sensing Centre for Earth System Research</a> und in der <a href='https://www.informatik.uni-leipzig.de/bsv/homepage/de'>Abteilung für Bild- und Signalverarbeitung</a> an der Universität Leipzig." },
 
   "about" : {
-    "en" : "Developing visualization tools for large-scale, multi-variate climate data sets.",
-    "de" : "Ich entwickle Visualisierungs-Werkzeuge für große, multivariate Klimadatensätze." },
-
+    "en" : "Developing <a href='https://www.lexcube.org/'>LexCube</a>, an interactive visualization for large-scale earth data sets.",
+    "de" : "Ich entwickle <a href='https://www.lexcube.org/'>LexCube</a>, eine interaktive Visualisierung für große, multivariate Klimadatensätze." 
+  },
   "picture" : "maximilian-soechting.jpg"
 }
