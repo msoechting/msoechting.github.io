@@ -9,7 +9,7 @@
     "en" : "E-Mail",
     "de" : "E-Mail" },
 
-  "alternative_emails" : [ ],
+  "alternative_emails" : [ "maximilian.soechting@uni-leipzig.de" ],
 
   "alternative_label" : {
     "en" : "Other",
@@ -23,7 +23,7 @@
     "en" : "More",
     "de" : "Weitere" },
 
-  "formspree" : "https://formspree.io/f/xayvdbbq",
+  "formspree" : "",
 
   "form_legend" : {
     "en" : "Drop Me a Line",

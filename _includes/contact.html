@@ -3,11 +3,16 @@
   <h1>{{ contact.heading.[page.lang] | escape }}</h1>
 </div>
 
-<form id="contact-form" action="{{ contact.formspree }}" method="POST">
+<form id="contact-form">
   <div class="form-group row">
     <span class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left">{{ contact.email_label.[page.lang] }}:</span>
     <div class="col-sm-7">
       <p class="form-control-static"><a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+      <p class="form-control-static text-muted">
+        {{ contact.alternative_label.[page.lang] }}:
+        {% for email in contact.alternative_emails %}{{ email }}{% if email != contact.alternative_emails.last %}, {% endif %}
+        {% endfor %}
+      </p>
     </div>
   </div>
   {% if contact.vcard %}
@@ -26,39 +31,4 @@
     </div>
   </div>
   {% endif %}
-
-  <div class="form-group row">
-    <div class="col-sm-7 col-sm-offset-3">
-      <h4>{{ contact.form_legend.[page.lang] }}:</h4>
-      <span class="text-muted">{{ contact.submit_info.[page.lang] }}</span>
-    </div>
-  </div>
-
-  <div class="form-group row">
-    <label for="_name" class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left">{{ contact.name_label.[page.lang] }}:</label>
-    <div class="col-sm-7">
-      <input type="text" class="form-control" id="_name" name="_name" placeholder="{{ contact.name_label.[page.lang] }}">
-    </div>
-  </div>
-
-  <div class="form-group row">
-    <label for="_replyto" class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left">{{ contact.email_label.[page.lang] }}:</label>
-    <div class="col-sm-7">
-      <input type="text" class="form-control" id="_replyto" name="_replyto" placeholder="{{ contact.email_label.[page.lang] }}">
-    </div>
-  </div>
-
-  <div class="form-group row">
-    <label for="_message" class="col-sm-2 col-sm-offset-1 form-control-label text-sm-right text-xs-left" >{{ contact.message_label.[page.lang] }}:</label>
-    <div class="col-sm-7">
-      <textarea class="form-control" rows="3" id="_message" name="{{ contact.message_label.[page.lang] }}"></textarea>
-    </div>
-  </div>
-
-  <div class="form-group row">
-    <div class="col-sm-2 col-sm-offset-3">
-      <button type="submit" class="btn btn-primary">{{ contact.submit_button.[page.lang] }}</button>
-    </div>
-
-  </div>
 </form>
