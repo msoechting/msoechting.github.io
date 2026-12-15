@@ -1,4 +1,121 @@
----
-layout: compress
----
-<!DOCTYPE html><html lang="{{ page.lang }}"><head><meta charset="{{ site.encoding }}"><meta http-equiv="refresh" content="0;url={{ site.url }}/{{ page.lang }}"><title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title><meta name="description" content="{{ site.description }}"><script>window.location.href = "{{ site.url }}/{{ page.lang }}"</script></head><body>If you are not redirected automatically, please manually continue to <a href='{{ site.url }}/{{ page.lang }}'>{{ site.url }}/{{ page.lang }}</a>.</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maximilian Söchting</title>
+  <meta name="description" content="Maximilian Söchting builds tools that make huge Earth and climate datasets easy to explore. Creator of Lexcube.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/lexcube-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="img/lexcube-96.png">
+  <link rel="apple-touch-icon" href="img/lexcube-180.png">
+  <meta name="theme-color" content="#f2efe7">
+  <link rel="preload" href="fonts/bricolage-grotesque-300-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=20261215120000">
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <a class="mark" href="./"><img src="img/lexcube-96.png" alt="Lexcube logo" width="20" height="20">soechting.de</a>
+  </div>
+
+  <div class="head">
+    <h1 class="name">Maximilian<br>Söchting</h1>
+    <figure class="globe">
+      <canvas id="globe" width="260" height="260" role="img" aria-label="Spinning globe showing the seasonal cycle of vegetation greenness, 2000–2023 average"></canvas>
+      <figcaption>Vegetation greenness (kNDVI) · <span id="globe-month">Jan</span>
+        <span class="src">NASA MODIS, gap-filled kNDVI, mean <span class="nw">2000–2023</span></span></figcaption>
+    </figure>
+  </div>
+
+  <div class="intro">
+    <p>Computer scientist turned Earth system scientist. I build tools that make huge Earth and climate datasets easy to explore, <span class="hl">for scientists and everyone else.</span></p>
+    <div class="facts">
+      <img src="img/maximilian-soechting.jpg" alt="Maximilian Söchting" width="96" height="96">
+      <ul>
+        <li>M.Sc. in IT-Systems Engineering, Hasso Plattner Institute Potsdam</li>
+        <li>PhD (submitted, defense early 2027) in Geosciences, Leipzig University</li>
+        <li>Creator of <a href="https://www.lexcube.org">Lexcube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="row next" id="next">
+    <div class="label"><span>01</span>Next</div>
+    <div>
+      <h2>Agentic AI x Earth system science.</h2>
+      <p>How will agentic AI shape the future of Earth system science research, and what will a research artifact look like in five years? Drawing on both computer science and Earth system data science, I'm investigating how agentic AI can be used for good: bringing out new, verifiable scientific insights at speed and scale.</p>
+    </div>
+  </section>
+
+  <section class="row" id="work">
+    <div class="label"><span>02</span>Work</div>
+    <div class="works">
+      <div class="work" data-video="lexcube">
+        <h3>Lexcube</h3>
+        <p class="note">Best Paper, IEEE CG&amp;A 2024</p>
+        <p>Lets users explore terabyte-scale Earth observation and climate datasets as interactive 3D cubes in the browser or in Jupyter notebooks. 37k Python package downloads and 800k+ Lexcube.org API requests since launch in 2022.</p>
+        <div class="links"><a href="https://www.lexcube.org">Lexcube.org</a><a href="https://github.com/msoechting/lexcube">GitHub</a><a href="https://doi.org/10.1109/MCG.2023.3321989">Paper</a></div>
+      </div>
+      <div class="work" data-video="physical-cube">
+        <h3>Physical data cube</h3>
+        <p class="note">Earth System Dynamics, 2026</p>
+        <p>A physical touch-enabled data cube that allows users to explore Earth system data in a playful and collaborative way. Exhibited to the public at ESA's Living Planet Symposium 2025 and the EGU General Assembly 2026.</p>
+        <div class="links"><a href="https://doi.org/10.5194/esd-17-687-2026">Paper</a><a href="https://doi.org/10.5446/73082">Demo video</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row" id="cv">
+    <div class="label"><span>03</span>CV</div>
+    <ul class="cv">
+      <li><span class="when">2021–2027</span><div><b>Leipzig University</b> <span>Research associate and PhD in geosciences (submitted, defense early 2027), funded by ESA (DeepESDL) and DFG (NFDI4Earth Pilots)</span></div></li>
+      <li><span class="when">2020–21</span><div><b>INNO-NGIN</b> <span>Co-founder and CTO, awarded top 6 in the Berlin-Brandenburg Business Plan Competition 2021</span></div></li>
+      <li><span class="when">2014–20</span><div><b>Hasso Plattner Institute</b> <span>B.Sc. and M.Sc. in IT-Systems Engineering, year abroad in Modena, Italy</span></div></li>
+    </ul>
+  </section>
+
+  <section class="row" id="publications">
+    <div class="pub-side">
+      <div class="label"><span>04</span>Publications</div>
+      <div class="pp-track"><aside class="pub-preview" aria-live="polite"></aside></div>
+    </div>
+    <ul class="pubs">
+      <li><span class="year">2026</span><div><a class="t" href="https://doi.org/10.5194/esd-17-687-2026">Interactive physical data cubes: A novel perspective for exploring Earth system dynamics</a><a class="bib" href="bib/2026-interactive-physical-cubes.bib">bib</a><span class="m"><b>Söchting</b>, Mahecha · Earth System Dynamics</span></div></li>
+      <li><span class="year">2025</span><div><a class="t" href="https://doi.org/10.1080/20964471.2025.2471646">Interactive Earth system data cube visualization in Jupyter notebooks</a><a class="bib" href="bib/2025-lexcube-jupyter.bib">bib</a><span class="m"><b>Söchting</b>, Scheuermann, Montero, Mahecha · Big Earth Data</span></div></li>
+      <li><span class="year">2025</span><div><a class="t" href="https://doi.org/10.1038/s41597-025-04447-5">DeepExtremeCubes: Earth system spatio-temporal data for assessing compound heatwave and drought impacts</a><a class="bib" href="bib/2025-deepextremecubes.bib">bib</a><span class="m">Ji et al., incl. <b>Söchting</b> · Scientific Data</span></div></li>
+      <li><span class="year">2024</span><div><a class="t" href="https://doi.org/10.1017/eds.2024.22">Earth System Data Cubes: Avenues for advancing Earth system research</a><a class="bib" href="bib/2024-esdc-avenues.bib">bib</a><span class="m">Montero et al., incl. <b>Söchting</b> · Environmental Data Science</span></div></li>
+      <li><span class="year">2024</span><div><a class="t" href="https://doi.org/10.1109/IGARSS53475.2024.10640742">On-Demand Earth System Data Cubes</a><a class="bib" href="bib/2024-ondemand-esdcs.bib">bib</a><span class="m">Montero, Aybar, Ji, Kraemer, <b>Söchting</b>, Teber, Mahecha · IGARSS</span></div></li>
+      <li><span class="year">2024</span><div><a class="t" href="https://doi.org/10.1109/MCG.2023.3321989">Lexcube: Interactive Visualization of Large Earth System Data Cubes</a><span class="aw">Best Paper</span><a class="bib" href="bib/2024-lexcube.org.bib">bib</a><span class="m"><b>Söchting</b>, Mahecha, Montero, Scheuermann · IEEE Computer Graphics and Applications</span></div></li>
+      <li><span class="year">2023</span><div><a class="t" href="https://doi.org/10.1038/s41597-023-02096-0">A standardized catalogue of spectral indices to advance the use of remote sensing in Earth system research</a><a class="bib" href="bib/2023-catalogue-spectral-indices.bib">bib</a><span class="m">Montero, Aybar, Mahecha, Martinuzzi, <b>Söchting</b>, Wieneke · Scientific Data</span></div></li>
+      <li><span class="year">2022</span><div><a class="t" href="https://doi.org/10.1007/978-3-030-94893-1_5">Tracking Eye Movement for Controlling Real-Time Image-Abstraction Techniques</a><a class="bib" href="bib/2022-eye-tracking.bib">bib</a><span class="m"><b>Söchting</b>, Trapp · CCIS</span></div></li>
+      <li><span class="year">2021</span><div><a class="t" href="https://iris.unimore.it/retrieve/handle/11380/1212419/314642/2020_ICPR_A_Heuristic_Based_Decision_Tree_for_Connected_Components_Labeling_of_3D_Volumes.pdf">A Heuristic-Based Decision Tree for Connected Components Labeling of 3D Volumes</a><a class="bib" href="bib/2021-heuristic-3d-ccl.bib">bib</a><span class="m"><b>Söchting</b>, Allegretti, Bolelli, Grana · ICPR</span></div></li>
+      <li><span class="year">2021</span><div><a class="t" href="https://doi.org/10.5220/0010267601120122">Software Forest: A Visualization of Semantic Similarities in Source Code using a Tree Metaphor</a><a class="bib" href="bib/2021-software-forest.bib">bib</a><span class="m">Atzberger et al., incl. <b>Söchting</b> · IVAPP</span></div></li>
+      <li><span class="year">2020</span><div><a class="t" href="https://doi.org/10.5220/0008964500250034">Controlling Image-Stylization Techniques using Eye Tracking</a><a class="bib" href="bib/2020-eye-tracking.bib">bib</a><span class="m"><b>Söchting</b>, Trapp · HUCAPP</span></div></li>
+      <li><span class="year">2018</span><div><a class="t" href="https://www.researchgate.net/publication/325415513_Service-based_Processing_and_Provisioning_of_Image-Abstraction_Techniques">Service-based Processing and Provisioning of Image-Abstraction Techniques</a><a class="bib" href="bib/2018-service-based-ip.bib">bib</a><span class="m">Richter, <b>Söchting</b>, Semmo, Döllner, Trapp · WSCG</span></div></li>
+      <li><span class="year">2017</span><div><a class="t" href="https://doi.org/10.1145/3132787.3139208">ProsumerFX: Mobile Design of Image Stylization Components</a><span class="aw">Best Paper</span><a class="bib" href="bib/2017-prosumerfx.bib">bib</a><span class="m">Dürschmid, <b>Söchting</b>, Semmo, Trapp, Döllner · SIGGRAPH Asia MGIA</span></div></li>
+    </ul>
+  </section>
+
+  <section class="row" id="contact">
+    <div class="label"><span>05</span>Contact</div>
+    <div>
+      <a class="mail" href="mailto:maximilian@soechting.de">maximilian@soechting.de</a>
+      <div class="elsewhere"><a href="https://www.linkedin.com/in/maximilian-s%C3%B6chting/">LinkedIn</a><a href="https://scholar.google.com/citations?hl=en&amp;user=BwcT1J0AAAAJ">Google Scholar</a><a href="https://github.com/msoechting">GitHub</a><a href="https://www.researchgate.net/profile/Maximilian-Soechting">ResearchGate</a></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Maximilian Söchting</span>
+    <span class="cube-key" aria-hidden="true"><i style="background:var(--navy)"></i><i style="background:var(--lav)"></i><i style="background:var(--coral)"></i></span>
+  </footer>
+
+</div>
+<script src="globe-data.js?v=20261215120000" defer></script>
+<script src="globe.js?v=20261215120000" defer></script>
+<script src="pubs-data.js?v=20261215120000" defer></script>
+<script src="pubs.js?v=20261215120000" defer></script>
+<script src="videos.js?v=20261215120000" defer></script>
+</body>
+</html>
